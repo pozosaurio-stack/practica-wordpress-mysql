@@ -1,0 +1,12 @@
+﻿Cliente: 29.9.2; Servidor: 29.9.2
+Docker Compose version v5.6.1
+{
+    "wordpress":  "7.1.5",
+    "php":  "8.3.37",
+    "mysql":  "8.4.13",
+    "sitio":  "Práctica WordPress y MySQL",
+    "url":  "http://localhost:8080/",
+    "tablas_wordpress":  12,
+    "entradas_publicadas":  2,
+    "host_mysql_resuelto":  "172.19.0.2"
+}

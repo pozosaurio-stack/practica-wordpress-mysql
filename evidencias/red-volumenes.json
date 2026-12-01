@@ -1,0 +1,36 @@
+﻿{
+    "red":  "practica-wordpress-mysql_wordpress_net",
+    "controlador":  "bridge",
+    "contenedores":  [
+                         {
+                             "Name":  "practica-wordpress-mysql-wordpress-1",
+                             "IPv4Address":  "172.19.0.3/16"
+                         },
+                         {
+                             "Name":  "practica-wordpress-mysql-mysql-1",
+                             "IPv4Address":  "172.19.0.2/16"
+                         }
+                     ],
+    "volumenes":  [
+                      {
+                          "servicio":  "mysql",
+                          "montajes":  [
+                                           {
+                                               "Type":  "volume",
+                                               "Name":  "practica-wordpress-mysql_mysql_data",
+                                               "Destination":  "/var/lib/mysql"
+                                           }
+                                       ]
+                      },
+                      {
+                          "servicio":  "wordpress",
+                          "montajes":  [
+                                           {
+                                               "Type":  "volume",
+                                               "Name":  "practica-wordpress-mysql_wordpress_data",
+                                               "Destination":  "/var/www/html"
+                                           }
+                                       ]
+                      }
+                  ]
+}

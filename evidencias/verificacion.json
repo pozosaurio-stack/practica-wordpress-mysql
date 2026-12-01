@@ -1,0 +1,80 @@
+﻿{
+    "fecha":  "2026-11-30T20:12:24-05:00",
+    "zona_horaria":  "America/Guayaquil",
+    "configuracion_compose":  "VALIDA",
+    "servicios":  [
+                      {
+                          "Service":  "mysql",
+                          "ID":  "dd6a31fd2b5d",
+                          "Image":  "mysql:8.4",
+                          "State":  "running",
+                          "Health":  "healthy"
+                      },
+                      {
+                          "Service":  "wordpress",
+                          "ID":  "926b942ee459",
+                          "Image":  "wordpress:php8.3-apache",
+                          "State":  "running",
+                          "Health":  "healthy"
+                      }
+                  ],
+    "aplicacion":  {
+                       "wordpress":  "7.1.5",
+                       "php":  "8.3.37",
+                       "mysql":  "8.4.13",
+                       "sitio":  "Práctica WordPress y MySQL",
+                       "url":  "http://localhost:8080/",
+                       "tablas_wordpress":  12,
+                       "entradas_publicadas":  2,
+                       "host_mysql_resuelto":  "172.19.0.2"
+                   },
+    "http":  {
+                 "acceso":  200,
+                 "inicio":  200
+             },
+    "persistencia":  {
+                         "ejecutada":  true,
+                         "marcador":  "8bb9dad8-e32c-427c-aa05-9bb80a4936ac",
+                         "antes":  {
+                                       "base_de_datos":  "8bb9dad8-e32c-427c-aa05-9bb80a4936ac",
+                                       "archivo":  "8bb9dad8-e32c-427c-aa05-9bb80a4936ac"
+                                   },
+                         "despues":  {
+                                         "base_de_datos":  "8bb9dad8-e32c-427c-aa05-9bb80a4936ac",
+                                         "archivo":  "8bb9dad8-e32c-427c-aa05-9bb80a4936ac"
+                                     },
+                         "contenedores_antes":  [
+                                                    {
+                                                        "Service":  "mysql",
+                                                        "ID":  "30270bc366bc",
+                                                        "Image":  "mysql:8.4",
+                                                        "State":  "running",
+                                                        "Health":  "healthy"
+                                                    },
+                                                    {
+                                                        "Service":  "wordpress",
+                                                        "ID":  "c2e23244f6ea",
+                                                        "Image":  "wordpress:php8.3-apache",
+                                                        "State":  "running",
+                                                        "Health":  "healthy"
+                                                    }
+                                                ],
+                         "contenedores_despues":  [
+                                                      {
+                                                          "Service":  "mysql",
+                                                          "ID":  "dd6a31fd2b5d",
+                                                          "Image":  "mysql:8.4",
+                                                          "State":  "running",
+                                                          "Health":  "healthy"
+                                                      },
+                                                      {
+                                                          "Service":  "wordpress",
+                                                          "ID":  "926b942ee459",
+                                                          "Image":  "wordpress:php8.3-apache",
+                                                          "State":  "running",
+                                                          "Health":  "healthy"
+                                                      }
+                                                  ],
+                         "resultado":  "CORRECTO: ambos contenedores cambiaron de ID y se conservaron la opcion de MySQL y el archivo de WordPress."
+                     }
+}

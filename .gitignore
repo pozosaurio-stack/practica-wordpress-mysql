@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+acceso-local.txt
+.local/
+*.mp3
+*guion*
+*guión*
+README*
+readme*
